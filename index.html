@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./index.css" />
+    <title>ABC College</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+
+    <header class="navbar">
+      <div class="logo">ABC College</div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="faculty.html">Faculty</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+    </header>
+
+    <!-- Hero Section -->
+
+    <section class="hero">
+      <section class="stats">
+        <div>
+          <h2>5000+</h2>
+          <p>Students</p>
+        </div>
+
+        <div>
+          <h2>120+</h2>
+          <p>Faculty</p>
+        </div>
+
+        <div>
+          <h2>50+</h2>
+          <p>Courses</p>
+        </div>
+
+        <div>
+          <h2>95%</h2>
+          <p>Placement</p>
+        </div>
+      </section>
+
+      <div class="hero-content">
+        <h1>Welcome to ABC College</h1>
+
+        <p>
+          Empowering students with quality education, innovation and practical
+          learning.
+        </p>
+
+        <a href="./courses.html" class="hero-btn"> Explore Courses </a>
+      </div>
+    </section>
+
+    <!-- About -->
+
+    <section id="about">
+      <h2 class="title">About Our College</h2>
+
+      <div class="about">
+        <div class="about-image">
+          <img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtIFaxstBqnwS4Borp0gMTYsvrpJZo13THIRHggbBMQJ6ZWgAlARkqbb8&s=10"
+            alt="College"
+          />
+        </div>
+
+        <div class="about-text">
+          <h3>Excellence in Education Since 1998</h3>
+
+          <p>
+            ABC College provides world-class education with modern laboratories,
+            experienced faculty, industry partnerships, and excellent campus
+            facilities.
+          </p>
+
+          <p>
+            Our goal is to prepare students for successful careers through
+            innovation, research, and leadership.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses -->
+
+    <section id="courses">
+      <h2 class="title">Popular Courses</h2>
+
+      <div class="course-container">
+        <div class="card">
+          <i class="fa-solid fa-laptop-code"></i>
+
+          <h3>Computer Science</h3>
+
+          <p>Programming, AI, Web Development, Cloud Computing.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-building"></i>
+
+          <h3>Civil Engineering</h3>
+
+          <p>Construction, Surveying, Structural Design.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-heart-pulse"></i>
+
+          <h3>Nursing</h3>
+
+          <p>Healthcare, Patient Care, Clinical Training.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-chart-line"></i>
+
+          <h3>Business Management</h3>
+
+          <p>Marketing, Finance, Entrepreneurship.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Faculty -->
+
+    <section id="faculty">
+      <h2 class="title">Our Faculty</h2>
+
+      <div class="faculty">
+        <div class="teacher">
+          <img src="https://randomuser.me/api/portraits/men/32.jpg" />
+
+          <h3>Dr. James Wilson</h3>
+
+          <p>Principal</p>
+        </div>
+
+        <div class="teacher">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" />
+
+          <h3>Dr. Sophia Lee</h3>
+
+          <p>Computer Science</p>
+        </div>
+
+        <div class="teacher">
+          <img src="https://randomuser.me/api/portraits/men/18.jpg" />
+
+          <h3>Dr. Michael Brown</h3>
+
+          <p>Civil Engineering</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Campus -->
+
+    <section>
+      <h2 class="title">Campus Facilities</h2>
+
+      <div class="course-container">
+        <div class="card">
+          <h3>Digital Library</h3>
+          <p>Thousands of online and offline books.</p>
+        </div>
+
+        <div class="card">
+          <h3>Modern Labs</h3>
+          <p>Advanced computer and science laboratories.</p>
+        </div>
+
+        <div class="card">
+          <h3>Sports</h3>
+          <p>Indoor & Outdoor sports facilities.</p>
+        </div>
+
+        <div class="card">
+          <h3>Hostel</h3>
+          <p>Comfortable accommodation for students.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Events -->
+
+    <section id="events">
+      <h2 class="title">Latest Events</h2>
+
+      <div class="events">
+        <div class="event">
+          <h3>Tech Fest 2026</h3>
+
+          <p>Coding competitions, Hackathon, Robotics Exhibition.</p>
+        </div>
+
+        <div class="event">
+          <h3>Sports Day</h3>
+
+          <p>Annual sports competitions and prize distribution.</p>
+        </div>
+
+        <div class="event">
+          <h3>Campus Placement Drive</h3>
+
+          <p>Top companies recruiting final year students.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+
+    <section id="contact">
+      <h2 class="title">Contact Us</h2>
+
+      <form>
+        <input type="text" placeholder="Your Name" required />
+
+        <input type="email" placeholder="Email Address" required />
+
+        <input type="text" placeholder="Phone Number" />
+
+        <textarea placeholder="Your Message"></textarea>
+
+        <button>Send Message</button>
+      </form>
+    </section>
+
+    <!-- Footer -->
+
+    <footer>
+      <h3>ABC College</h3>
+
+      <p>123 College Road, Your City, India</p>
+
+      <p>Email: info@abccollege.edu</p>
+
+      <div class="social">
+        <i class="fab fa-facebook"></i>
+
+        <i class="fab fa-instagram"></i>
+
+        <i class="fab fa-linkedin"></i>
+
+        <i class="fab fa-youtube"></i>
+      </div>
+
+      <p>© 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  <script src="./script.js"></script>
+</html>
